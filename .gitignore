@@ -1,0 +1,19 @@
+assets/external/
+*.py[cod]
+__pycache__/
+.states
+.web
+
+# Python
+.venv/
+venv/
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.db
+*.db
